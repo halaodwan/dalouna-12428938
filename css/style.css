@@ -1,0 +1,242 @@
+/* 
+ css/styles.css 
+ Student Name: Hala ref'at Odwan
+ Student Id: 12428938
+*/
+
+:root {
+    --bg: #faf7f2;
+    --text: hwb(0 12% 88%);
+    --muted: #6b6b6b;
+    --brand: #216869;
+    --brand-2: #49a078;
+    --card: #ffffff;
+    --border: #e9e3db;
+}
+
+
+body {
+    margin: 0;
+    font-family: "Rubik", sans-serif, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+    color: var(--text);
+    background: var(--bg);
+    line-height: 1.6;
+}
+.site-header {
+    background: var(--bg);
+    padding: 0.3rem 3rem;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: var(--brand);
+    font-weight: 600;
+}
+.links {
+    display: flex;
+    gap: 2rem;
+}
+nav a{ 
+    text-decoration: none;
+    color: var(--brand);
+}
+
+nav a:hover {
+    color:#012f30;
+}
+
+.hero {
+  text-align: center;
+  padding: 120px 20px;
+  background: url("../images/bg.jpg") center/cover no-repeat;
+  color: #ffffff;
+}
+
+.hero h6 {
+  font-size: 12px;
+  background: var(--brand-2);
+  display: inline-block;
+  padding: 6px 12px;
+  border-radius: 30px;
+  color: black;
+}
+.hero h1 {
+  font-size: 48px;
+  margin: 10px 0;
+  font-weight: bolder;
+}
+
+.hero input {
+  margin-top: 20px;
+  background: var(--brand);
+  border: none;
+  padding: 15px 20px;
+  border-radius: 30px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  color: var(--border);
+}
+
+aside{
+    color: var(--muted);
+}
+#about {
+  padding: 60px 6%;
+  display: flex;
+  gap: 20px;
+}
+
+#about article {
+  background: var(--card);
+  padding: 20px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  width: 50%;
+  font-size: 14px;
+}
+.c {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+.d {
+    font-weight: lighter;
+    border: 1px solid var(--border);
+    border-radius: 30px;
+    padding: 2px 8px;
+    font-size: 11px;
+}
+
+#menu {
+  padding: 60px 6%;
+}
+
+#menu h1 {
+  margin-bottom: 1.5rem;
+}
+.menuu b {
+    color: var(--muted);
+}
+
+#menu > div {
+  display: flex;
+  gap: 20px;
+}
+
+#menu article {
+  background: var(--card);
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  padding: 20px;
+  width: 33%;
+}
+.dish {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.dish .Price {
+    font-weight: bold;
+    color: var(--brand-2);
+}
+#menu p {
+    color: var(--muted);
+}
+#hours-contact {
+  padding: 60px 6%;
+  display: flex;
+  gap: 20px;
+}
+
+.box { background: var(--card);
+  padding: 20px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  width: 50%;
+  font-size: 14px;
+
+}
+.day {
+    display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.num {
+    font-weight: bold;
+}
+.email {
+    color: var(--brand-2);
+}
+.e {
+    color: var(--muted);
+}
+
+#find-us {
+  padding: 60px 6%;
+  display: flex; 
+  gap: 20px;
+}
+
+#find-us article {
+  background: var(--card);
+  padding: 20px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  width: 50%;
+  height: 200px;
+}
+#find-us img {
+  background: var(--card);
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  width: 50%;
+  height: 240px;
+}
+
+#find-us img {
+  object-fit: cover;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  font-size: 14px;
+  color: var(--muted);
+  margin-top: 40px;
+}
+.name {
+    color: var(--brand-2);
+}
+
+@media (max-width: 768px) {
+  nav {
+    justify-content: center;
+    font-size: 14px;
+    gap: 1rem;
+  }
+
+  #about,
+  #menu > div,
+  #hours,
+  #find-us {
+    flex-direction: column;
+  }
+
+  #about article,
+  #menu article,
+  #hours > div,
+  #find-us article,
+  #find-us img {
+    width: 100%;
+  }
+
+  .hero h1 {
+    font-size: 32px;
+  }
+
+}
